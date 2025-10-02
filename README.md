@@ -6,5 +6,5 @@
 
 I'm deeply interested in data analysis and applying advanced computing techniques, with a keen focus on Data Science and Machine Learning, to convert complex data into valuable knowledge and practical solutions.
 
-🌐 **Find me here:** [LinkedIn](link-al-tuo-profilo-linkedin)
+🌐 **Find me here:** [LinkedIn](https://www.linkedin.com/in/mattia-borgia-7b1016289/)
   
